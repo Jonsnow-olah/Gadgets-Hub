@@ -23,7 +23,7 @@ export default function CartSidebar({ isOpen, onClose }: Props) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          productId: 'prod_5tXjKpbZ6NCqxipqIyHoFX', // Replace with your product ID
+          productId: 'prod_5tXjKpbZ6NCqxipqIyHoFX', // Replace with my product ID
         }),
       });
       
